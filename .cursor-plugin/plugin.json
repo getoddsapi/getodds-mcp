@@ -8,7 +8,7 @@
     "url": "https://getoddsapi.com"
   },
   "homepage": "https://getoddsapi.com",
-  "repository": "https://github.com/getodds-mcp",
+  "repository": "https://github.com/getoddsapi/getodds-mcp",
   "license": "MIT",
   "keywords": [
     "mcp",

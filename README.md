@@ -1,5 +1,7 @@
 # Sports odds MCP server: getodds-mcp
 
+[![getoddsapi/getodds-mcp MCP server](https://glama.ai/mcp/servers/getoddsapi/getodds-mcp/badges/score.svg)](https://glama.ai/mcp/servers/getoddsapi/getodds-mcp)
+
 [![mcptry](https://mcptry.com/badge/com.getoddsapi/getodds)](https://mcptry.com/servers/com.getoddsapi/getodds)
 
 A sports betting odds MCP server for Claude, Cursor, VS Code and any MCP client. Ask an AI agent for current sportsbook odds or pick'em lines; it answers from captured data through getoddsapi.com, with timestamps.
